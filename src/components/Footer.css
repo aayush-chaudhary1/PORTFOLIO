@@ -1,0 +1,20 @@
+.footer {
+    padding: 2rem 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    background-color: var(--bg-primary);
+}
+
+.footer-text {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.875rem;
+    /* sm */
+    letter-spacing: 0.1em;
+    font-weight: 300;
+    cursor: default;
+    transition: color 0.3s ease;
+}
+
+.footer-text:hover {
+    color: var(--accent);
+}

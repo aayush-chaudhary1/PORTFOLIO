@@ -1,0 +1,11 @@
+.app-container {
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    /* Selection Color */
+}
+
+::selection {
+    background-color: var(--accent);
+    color: white;
+}

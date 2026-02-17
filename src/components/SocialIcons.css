@@ -1,0 +1,29 @@
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+.social-icon:hover {
+    background-color: var(--accent);
+    color: white;
+}
+
+.social-svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
